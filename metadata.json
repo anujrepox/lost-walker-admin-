@@ -1,0 +1,7 @@
+{
+  "name": "Glass Pomodoro",
+  "description": "Minimalist translucent glassy Pomodoro timer for deep, distraction-free focus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
